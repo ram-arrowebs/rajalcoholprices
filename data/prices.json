@@ -3016,6 +3016,15 @@
       "MRP": 2265
     },
     {
+      "SerialNo": 2156,
+      "Type": "IMFL",
+      "SuplierName": "Sagar Wines Marketeers Limited",
+      "BrandName": "ABSOLUT VODKA(200 ML*24)",
+      "Packing": 200,
+      "MSP": 0,
+      "MRP": 625
+    },
+    {
       "SerialNo": 2134,
       "Type": "IMFL",
       "SuplierName": "Sagar Wines Marketeers Limited",
@@ -3023,6 +3032,15 @@
       "Packing": 50,
       "MSP": 0,
       "MRP": 165
+    },
+    {
+      "SerialNo": 2157,
+      "Type": "IMFL",
+      "SuplierName": "Sagar Wines Marketeers Limited",
+      "BrandName": "ABSOLUT VODKA(quarts)",
+      "Packing": 750,
+      "MSP": 0,
+      "MRP": 2010
     },
     {
       "SerialNo": 1020,
