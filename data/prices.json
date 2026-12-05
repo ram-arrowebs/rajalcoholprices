@@ -4969,6 +4969,15 @@
       "MRP": 5930
     },
     {
+      "SerialNo": 2181,
+      "Type": "IMFL",
+      "SuplierName": "Sagar Wines Marketeers Limited",
+      "BrandName": "BRANCOTT ESTATE MARLBOROUGH SAUVIGNON BLANC(750 ML (6 Bottles))",
+      "Packing": 750,
+      "MSP": 0,
+      "MRP": 3530
+    },
+    {
       "SerialNo": 1975,
       "Type": "IMFL",
       "SuplierName": "Pernod Recard India P. Ltd.",
@@ -4976,6 +4985,15 @@
       "Packing": 750,
       "MSP": 0,
       "MRP": 3540
+    },
+    {
+      "SerialNo": 2182,
+      "Type": "IMFL",
+      "SuplierName": "Sagar Wines Marketeers Limited",
+      "BrandName": "BRANCOTT ESTATE PINOT NOIR (13.5%)(750 ML (6 Bottles))",
+      "Packing": 750,
+      "MSP": 0,
+      "MRP": 3260
     },
     {
       "SerialNo": 1976,
@@ -13492,6 +13510,42 @@
       "MRP": 2130
     },
     {
+      "SerialNo": 2183,
+      "Type": "IMFL",
+      "SuplierName": "Allied Blenders and Distillers  Ltd",
+      "BrandName": "RANGEELA JHATPAT JAMUN CONTEMPORARY INDIAN FLAVOURED VODKA(Nips)",
+      "Packing": 180,
+      "MSP": 0,
+      "MRP": 550
+    },
+    {
+      "SerialNo": 2184,
+      "Type": "IMFL",
+      "SuplierName": "Allied Blenders and Distillers  Ltd",
+      "BrandName": "RANGEELA JHATPAT JAMUN CONTEMPORARY INDIAN FLAVOURED VODKA(quarts)",
+      "Packing": 750,
+      "MSP": 0,
+      "MRP": 2200
+    },
+    {
+      "SerialNo": 2185,
+      "Type": "IMFL",
+      "SuplierName": "Allied Blenders and Distillers  Ltd",
+      "BrandName": "RANGEELA KALA KHATTA CONTEMPORARY INDIAN FLAVOURED VODKA(Nips)",
+      "Packing": 180,
+      "MSP": 0,
+      "MRP": 550
+    },
+    {
+      "SerialNo": 2186,
+      "Type": "IMFL",
+      "SuplierName": "Allied Blenders and Distillers  Ltd",
+      "BrandName": "RANGEELA KALA KHATTA CONTEMPORARY INDIAN FLAVOURED VODKA(quarts)",
+      "Packing": 750,
+      "MSP": 0,
+      "MRP": 2200
+    },
+    {
       "SerialNo": 494,
       "Type": "IMFL",
       "SuplierName": "SULA VINEYARDS LTD (UNIT-2)",
@@ -14104,18 +14158,18 @@
       "MRP": 200
     },
     {
-      "SerialNo": 1837,
+      "SerialNo": 1713,
       "Type": "IMFL",
-      "SuplierName": "Rajasthan Liquors Ltd.  (IMFL)",
+      "SuplierName": "Pernod Recard India P. Ltd.",
       "BrandName": "ROYAL STAG DOUBLE DARK PEATY WHISKY(Pints)",
       "Packing": 375,
       "MSP": 0,
       "MRP": 400
     },
     {
-      "SerialNo": 1713,
+      "SerialNo": 1837,
       "Type": "IMFL",
-      "SuplierName": "Pernod Recard India P. Ltd.",
+      "SuplierName": "Rajasthan Liquors Ltd.  (IMFL)",
       "BrandName": "ROYAL STAG DOUBLE DARK PEATY WHISKY(Pints)",
       "Packing": 375,
       "MSP": 0,
