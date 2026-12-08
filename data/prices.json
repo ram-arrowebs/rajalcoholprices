@@ -1830,7 +1830,7 @@
     {
       "SerialNo": 326,
       "Type": "COUNTRY LIQUOR",
-      "SuplierName": "Srasti Liquor Bottling LLP",
+      "SuplierName": "AgriBiotech Ajitgarh Distt. Sikar",
       "BrandName": "KESARIYO STRONG C.L. ENA(Nips)",
       "Packing": 180,
       "MSP": 60,
@@ -4265,6 +4265,51 @@
       "Packing": 700,
       "MSP": 0,
       "MRP": 4310
+    },
+    {
+      "SerialNo": 2194,
+      "Type": "IMFL",
+      "SuplierName": "SUN MOON INC PONDA GOA",
+      "BrandName": "BEVORO BERRY BLAZE(330 ml)",
+      "Packing": 330,
+      "MSP": 0,
+      "MRP": 170
+    },
+    {
+      "SerialNo": 2195,
+      "Type": "IMFL",
+      "SuplierName": "SUN MOON INC PONDA GOA",
+      "BrandName": "BEVORO JAMUN SHOT(330 ml)",
+      "Packing": 330,
+      "MSP": 0,
+      "MRP": 140
+    },
+    {
+      "SerialNo": 2196,
+      "Type": "IMFL",
+      "SuplierName": "SUN MOON INC PONDA GOA",
+      "BrandName": "BEVORO LEMON BUZZ(330 ml)",
+      "Packing": 330,
+      "MSP": 0,
+      "MRP": 140
+    },
+    {
+      "SerialNo": 2197,
+      "Type": "IMFL",
+      "SuplierName": "SUN MOON INC PONDA GOA",
+      "BrandName": "BEVORO MINT MODE(330 ml)",
+      "Packing": 330,
+      "MSP": 0,
+      "MRP": 170
+    },
+    {
+      "SerialNo": 2198,
+      "Type": "IMFL",
+      "SuplierName": "SUN MOON INC PONDA GOA",
+      "BrandName": "BEVORO ORANGE VIBE(330 ml)",
+      "Packing": 330,
+      "MSP": 0,
+      "MRP": 140
     },
     {
       "SerialNo": 1853,
@@ -14059,18 +14104,18 @@
       "MRP": 210
     },
     {
-      "SerialNo": 1802,
+      "SerialNo": 1710,
       "Type": "IMFL",
-      "SuplierName": "Pernod Recard India P. Ltd.",
+      "SuplierName": "Rajasthan Liquors Ltd.  (IMFL)",
       "BrandName": "ROYAL STAG BARREL SELECT PREMIER WHISKY(Pints)",
       "Packing": 375,
       "MSP": 0,
       "MRP": 425
     },
     {
-      "SerialNo": 1710,
+      "SerialNo": 1802,
       "Type": "IMFL",
-      "SuplierName": "Rajasthan Liquors Ltd.  (IMFL)",
+      "SuplierName": "Pernod Recard India P. Ltd.",
       "BrandName": "ROYAL STAG BARREL SELECT PREMIER WHISKY(Pints)",
       "Packing": 375,
       "MSP": 0,
