@@ -14104,18 +14104,18 @@
       "MRP": 210
     },
     {
-      "SerialNo": 1710,
+      "SerialNo": 1802,
       "Type": "IMFL",
-      "SuplierName": "Rajasthan Liquors Ltd.  (IMFL)",
+      "SuplierName": "Pernod Recard India P. Ltd.",
       "BrandName": "ROYAL STAG BARREL SELECT PREMIER WHISKY(Pints)",
       "Packing": 375,
       "MSP": 0,
       "MRP": 425
     },
     {
-      "SerialNo": 1802,
+      "SerialNo": 1710,
       "Type": "IMFL",
-      "SuplierName": "Pernod Recard India P. Ltd.",
+      "SuplierName": "Rajasthan Liquors Ltd.  (IMFL)",
       "BrandName": "ROYAL STAG BARREL SELECT PREMIER WHISKY(Pints)",
       "Packing": 375,
       "MSP": 0,
@@ -16586,6 +16586,15 @@
       "Packing": 750,
       "MSP": 0,
       "MRP": 1100
+    },
+    {
+      "SerialNo": 2199,
+      "Type": "IMFL",
+      "SuplierName": "Radico Khaitan Ltd-Reengus",
+      "BrandName": "THE KOHINOOR RESERVE INDIAN DARK RUM(750 ML (6 Bottles))",
+      "Packing": 750,
+      "MSP": 0,
+      "MRP": 5425
     },
     {
       "SerialNo": 2078,
