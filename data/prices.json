@@ -14167,18 +14167,18 @@
       "MRP": 210
     },
     {
-      "SerialNo": 1711,
+      "SerialNo": 1803,
       "Type": "IMFL",
-      "SuplierName": "Rajasthan Liquors Ltd.  (IMFL)",
+      "SuplierName": "Pernod Recard India P. Ltd.",
       "BrandName": "ROYAL STAG BARREL SELECT PREMIER WHISKY(Pints)",
       "Packing": 375,
       "MSP": 0,
       "MRP": 425
     },
     {
-      "SerialNo": 1803,
+      "SerialNo": 1711,
       "Type": "IMFL",
-      "SuplierName": "Pernod Recard India P. Ltd.",
+      "SuplierName": "Rajasthan Liquors Ltd.  (IMFL)",
       "BrandName": "ROYAL STAG BARREL SELECT PREMIER WHISKY(Pints)",
       "Packing": 375,
       "MSP": 0,
@@ -16658,6 +16658,15 @@
       "Packing": 750,
       "MSP": 0,
       "MRP": 5425
+    },
+    {
+      "SerialNo": 2208,
+      "Type": "IMFL",
+      "SuplierName": "Parsan Brothers",
+      "BrandName": "THE MACALLAN 12 YEARS OLD HIGHLAND SINGLE MALT SCOTCH WHISKY DOUBLE CASK COLLECTION(700 ML (6 Bottle))",
+      "Packing": 700,
+      "MSP": 0,
+      "MRP": 9075
     },
     {
       "SerialNo": 2079,
